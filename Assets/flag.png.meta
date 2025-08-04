@@ -105,8 +105,8 @@ TextureImporter:
         y: 0
         width: 97
         height: 201
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -121,14 +121,15 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 082bbe1fc3e4c6d48af2b9d128ed1df8
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      flag_0: -5154189640090123692
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

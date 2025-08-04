@@ -105,8 +105,8 @@ TextureImporter:
         y: 19
         width: 232
         height: 144
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -121,14 +121,15 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c997533efe00e8a46a6c7fc01e89550b
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      car_0: -8030835215644163416
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
